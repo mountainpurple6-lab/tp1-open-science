@@ -1,5 +1,3 @@
-# tp1-open-science
-Analyse de courbes de croissance bactérienne
 # Courbes de croissance bactérienne
 
 ## Objectif
@@ -10,8 +8,8 @@ Le fichier `data/raw/croissance.csv` contient des mesures de densité optique (D
 
 ## Auteurs
 - Saidi Yassine
-- riazi safia
-- Messaoudi hanane
+- Riazi Safia
+- Messaoudi Hanane
 
 ## Licence
 Ce projet est sous licence MIT.
