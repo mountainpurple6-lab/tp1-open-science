@@ -15,3 +15,5 @@ Le fichier `data/raw/croissance.csv` contient des mesures de densité optique (D
 Ce projet est sous licence MIT.
  ## Méthode
 Le taux de croissance est calculé sur la phase exponentielle.
+## Remarque
+Données à vérifier avant analyse.
